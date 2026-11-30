@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-23T17:35:09+00:00",
+  "generated": "2026-11-30T18:37:00+00:00",
   "sample": false,
   "substack": [
     {
@@ -23,11 +23,18 @@
   ],
   "lesswrong": [
     {
+      "title": "Puria's Shortform",
+      "subtitle": "",
+      "url": "https://www.lesswrong.com/posts/HP3tNnSxWg8r4HXDZ/puria-s-shortform",
+      "date": "2026-11-28",
+      "karma": 0
+    },
+    {
       "title": "Reducing the Resource Gap Between Lab and External Safety Researchers",
       "subtitle": "How philanthropic organisations can help close the resource gap between frontier labs and independent AI safety research. This post draws on Geodesic Research's experience deploying philanthropic funding in support of a compute-heavy…",
       "url": "https://www.lesswrong.com/posts/aCGx79eGafwDcXEgf/reducing-the-resource-gap-between-lab-and-external-safety",
       "date": "2026-09-16",
-      "karma": 78
+      "karma": 85
     },
     {
       "title": "Inoculation Midtraining with Learned Neologisms",
@@ -48,14 +55,14 @@
       "subtitle": "This is a dual post that lays out our current research project where we compare pre-RL-training methods on their ability to prevent models from ‘proto-training gaming,’ which we predict is selected for over the course of production RL…",
       "url": "https://www.lesswrong.com/posts/nhjkHsppEk98xxmPe/why-study-alignment-interventions-on-pre-rl-checkpoints",
       "date": "2026-07-08",
-      "karma": 70
+      "karma": 71
     },
     {
       "title": "Announcing Geodesic Research",
       "subtitle": "We're a Cambridge, UK-based AI safety organisation that’s asking: how can we build the most robust alignment initialisations for capable LLMs? We’re one of the few non-profit organisations positioned to answer this question empirically.…",
       "url": "https://www.lesswrong.com/posts/xBbYGer8w45kxkaWr/announcing-geodesic-research",
       "date": "2026-05-27",
-      "karma": 90
+      "karma": 91
     },
     {
       "title": "Learned Chain-of-Thought Obfuscation Generalises to Unseen Tasks",
@@ -69,7 +76,7 @@
       "subtitle": "TL;DR LLMs pretrained on data about misaligned AIs themselves become less aligned. Luckily, pretraining LLMs with synthetic data about good AIs helps them become more aligned. These alignment priors persist through post-training,…",
       "url": "https://www.lesswrong.com/posts/TcfyGD2aKdZ7Rt3hk/alignment-pretraining-ai-discourse-causes-self-fulfilling",
       "date": "2025-12-21",
-      "karma": 209
+      "karma": 210
     },
     {
       "title": "Architectures for Increased Externalisation of Reasoning",
