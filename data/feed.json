@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T00:49:47+00:00",
+  "generated": "2026-12-21T14:29:17+00:00",
   "sample": false,
   "substack": [
     {
@@ -27,7 +27,7 @@
       "subtitle": "TL;DR: * We perform Post-Training Diffing experiments to isolate a particular dataset within the Dolci training stack—precise instruction following—as likely partially causally responsible for Olmo-3.1-32B's high rates of verbalised…",
       "url": "https://www.lesswrong.com/posts/sKL52JbkAx2Z2e2iW/how-does-reinforcement-learning-select-for-model-cognition-a",
       "date": "2026-12-03",
-      "karma": 71
+      "karma": 72
     },
     {
       "title": "Puria's Shortform",
@@ -41,7 +41,7 @@
       "subtitle": "How philanthropic organisations can help close the resource gap between frontier labs and independent AI safety research. This post draws on Geodesic Research's experience deploying philanthropic funding in support of a compute-heavy…",
       "url": "https://www.lesswrong.com/posts/aCGx79eGafwDcXEgf/reducing-the-resource-gap-between-lab-and-external-safety",
       "date": "2026-09-16",
-      "karma": 88
+      "karma": 89
     },
     {
       "title": "Inoculation Midtraining with Learned Neologisms",
@@ -55,7 +55,7 @@
       "subtitle": "This is a dual post that lays out our current research project where we compare different pre-RL alignment methods and their ability to prevent models from ‘proto-training gaming,’ which we predict is selected for over the course of RL…",
       "url": "https://www.lesswrong.com/posts/5KHLQkW8M87FzbM5a/why-study-proto-training-gaming-as-an-adversarial-alignment",
       "date": "2026-07-08",
-      "karma": 57
+      "karma": 59
     },
     {
       "title": "Why study alignment interventions on pre-RL checkpoints?",
@@ -69,7 +69,7 @@
       "subtitle": "We're a Cambridge, UK-based AI safety organisation that’s asking: how can we build the most robust alignment initialisations for capable LLMs? We’re one of the few non-profit organisations positioned to answer this question empirically.…",
       "url": "https://www.lesswrong.com/posts/xBbYGer8w45kxkaWr/announcing-geodesic-research",
       "date": "2026-05-27",
-      "karma": 91
+      "karma": 92
     },
     {
       "title": "Learned Chain-of-Thought Obfuscation Generalises to Unseen Tasks",
